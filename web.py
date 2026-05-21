@@ -32,9 +32,9 @@ def run_app():
         st.subheader("🔍 Danh sách chi tiết các giao dịch")
         filter_status = st.selectbox("Lọc danh sách theo trạng thái giao dịch:", ["Tất cả giao dịch", "Chỉ giao dịch bất thường", "Chỉ giao dịch bình thường"])
         
-        if filter_status == "Chỉ giao dịch bất thường":
+        if filter_status == "Chỉ các giao dịch bất thường":
             st.dataframe(anomalies, use_container_width=True)
-        elif filter_status == "Chỉ giao dịch bình thường":
+        elif filter_status == "Chỉ các giao dịch bình thường":
             st.dataframe(df_processed[df_processed['Status'] == 'Bình thường'], use_container_width=True)
         else:
             st.dataframe(df_processed, use_container_width=True)
