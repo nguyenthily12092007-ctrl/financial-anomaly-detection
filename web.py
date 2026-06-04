@@ -24,7 +24,7 @@ def run_app():
         st.subheader("📋 Tổng quan dữ liệu Sổ cái")
         col1, col2, col3 = st.columns(3)
         col1.metric("Tổng số giao dịch", f"{len(df_processed):,}")
-        col2.metric("Số giao dịch bất thường", f"{len(anomalies)}", delta=f"{len(anomalies)} nghi vấn", delta_color="inverse")
+        col2.metric("Số các giao dịch bất thường", f"{len(anomalies)}", delta=f"{len(anomalies)} nghi vấn", delta_color="inverse")
         col3.metric("Tỷ lệ bất thường thực tế", f"{(len(anomalies)/len(df_processed))*100:.2f}%")
         
         # Bộ lọc danh sách bảng dữ liệu
